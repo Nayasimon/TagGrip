@@ -35,7 +35,7 @@ Testing the first flex sensor setup on an Arduino Uno board, before moving to th
 | `cube-tags/Tag0.png` … `Tag5.png` | AprilTags for the cube faces |
 | `hand-tag/Tag6.png` | AprilTag for the back of the hand |
 | `camera_test.py` | Detects the AprilTags from a webcam and shows which cube faces and whether the hand are visible |
-| `TagGrip-arduinoUno/` | KiCad project for the circuit |
+| `TagGrip/` | KiCad project for the circuit |
 | `img/` | Circuit diagram and test videos |
 
 ## Running the camera test
