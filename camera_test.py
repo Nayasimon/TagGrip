@@ -8,6 +8,7 @@ HAND_TAG_ID = 6
 dictionary = cv2.aruco.getPredefinedDictionary(
     cv2.aruco.DICT_APRILTAG_36h11
 )
+
 parameters = cv2.aruco.DetectorParameters()
 detector = cv2.aruco.ArucoDetector(dictionary, parameters)
 
